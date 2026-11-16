@@ -21,7 +21,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| [eggcubatorFletv2](https://github.com/Error-404-me/eggcubatorFletv2) | IoT-powered chicken egg incubator application | Python |
+| [eggcubatorFletv3](https://github.com/Error-404-me/eggcubatorFletv3) | IoT-powered chicken egg incubator application | Python |
 | [sign_line](https://github.com/Error-404-me/sign_line) | Real-time speech-to-text and Filipino Sign Language (FSL) detection | Python |
 | [eggcubator-react-native](https://github.com/Error-404-me/eggcubator-react-native) | React Native (mobile) build of the IoT chicken egg incubator app | React Native |
 | [ck-disciple-track](https://github.com/Error-404-me/ck-disciple-track) | Web-based tracking project | JavaScript |
