@@ -40,6 +40,7 @@
   <img src="https://img.shields.io/badge/Flet-00B2FF?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/IoT-00979D?style=for-the-badge&logo=internetarchive&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
 </p>
 
 ---
